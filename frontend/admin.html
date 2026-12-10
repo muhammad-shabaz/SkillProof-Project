@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration · SkillProof</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <style>
+    .sidebar-scrim { position: fixed; inset: 0; background: rgba(3,7,15,.62); z-index: 55; display: none; }
+    .sidebar-scrim.is-open { display: block; }
+    .admin-badge { margin-left: 6px; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span>SkillProof<small>Administration</small></span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="sidebar-group">
+          <a class="side-link" href="#/dashboard" data-admin-route="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+          <a class="side-link" href="#/users" data-admin-route="users"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg><span>Users</span></a>
+        </div>
+        <div class="sidebar-group">
+          <h5>Opportunities</h5>
+          <a class="side-link" href="#/jobs" data-admin-route="jobs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><span>Jobs</span></a>
+          <a class="side-link" href="#/scholarships" data-admin-route="scholarships"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="5"/><path d="m8.5 12.5-1 8L12 18l4.5 2.5-1-8"/></svg><span>Scholarships</span></a>
+          <a class="side-link" href="#/verification" data-admin-route="verification"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Verification</span></a>
+        </div>
+        <div class="sidebar-group">
+          <h5>Governance</h5>
+          <a class="side-link" href="#/audit" data-admin-route="audit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Audit log</span></a>
+          <a class="side-link" href="/dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back to app</span></a>
+        </div>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="sidebar-user">
+          <span class="avatar" id="adminAvatar">A</span>
+          <span class="who"><strong id="adminName">Administrator</strong><span>Full access</span></span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="topbar-icon menu-btn" id="menuBtn" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-title" id="adminTitle">Administration<span>Opportunity and account management</span></div>
+        <div class="topbar-actions">
+          <span class="badge badge--accent">Administrator</span>
+          <button class="btn btn--ghost btn--sm" id="logoutBtn">Sign out</button>
+        </div>
+      </header>
+      <main class="page" id="adminContent">
+        <div class="skeleton" style="height:26px;width:28%;margin-bottom:16px"></div>
+        <div class="grid-4"><div class="skeleton" style="height:90px"></div><div class="skeleton" style="height:90px"></div><div class="skeleton" style="height:90px"></div><div class="skeleton" style="height:90px"></div></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

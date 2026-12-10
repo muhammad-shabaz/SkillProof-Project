@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile setup · SkillProof</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div class="wizard-shell">
+    <header class="wizard-top">
+      <div class="container">
+        <a class="brand" href="/dashboard">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span>SkillProof</span>
+        </a>
+        <div class="row" style="gap:16px">
+          <span class="wizard-progress-text">Step <strong id="stepCurrent">1</strong> of 10 · <span id="stepName">Personal information</span></span>
+          <a class="btn btn--ghost btn--xs" href="/dashboard">Save &amp; exit</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="wizard-body">
+      <div class="container">
+        <div class="progress mb-3"><span id="wizardProgress" style="width:10%"></span></div>
+        <div class="wizard-grid">
+          <ol class="wizard-steps" id="wizardSteps"></ol>
+          <div class="wizard-main">
+            <div class="wizard-panel" id="wizardPanel">
+              <div class="skeleton" style="height:28px;width:40%;margin-bottom:14px"></div>
+              <div class="skeleton" style="height:14px;width:70%;margin-bottom:28px"></div>
+              <div class="skeleton" style="height:180px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script type="module" src="/assets/js/onboarding.js"></script>
+</body>
+</html>

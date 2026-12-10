@@ -1,0 +1,5 @@
+cd "C:\Users\saifia computers\Documents\Shabaz Khan SkillProof Project"
+
+& ".\.dev\mariadb\bin\mariadbd.exe" --defaults-file="$PWD\.dev\data\my.ini" --basedir="$PWD\.dev\mariadb" --console
+
+npm run dev

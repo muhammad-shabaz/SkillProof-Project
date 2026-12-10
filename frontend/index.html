@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillProof — Your Skills. Your Proof. Your Next Opportunity.</title>
+  <meta name="description" content="SkillProof is an evidence-based portfolio, job and scholarship recommendation platform. Build a professional portfolio, prove your skills with real evidence, and discover opportunities that match your profile.">
+  <meta property="og:title" content="SkillProof — Evidence-based career intelligence">
+  <meta property="og:description" content="Build a professional portfolio, prove your skills with real evidence, and discover matching jobs and scholarships.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#080D18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
+</head>
+<body>
+  <a href="#main" class="sr-only">Skip to content</a>
+
+  <header class="site-nav" id="siteNav">
+    <div class="container">
+      <a class="brand" href="/" aria-label="SkillProof home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        </span>
+        <span>SkillProof<small>Evidence-based careers</small></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#matching">Matching</a>
+        <a href="#scholarships">Scholarships</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <a class="btn btn--quiet btn--sm" href="/auth.html">Sign in</a>
+        <a class="btn btn--primary btn--sm" href="/auth.html?mode=register">Get started</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero ----------------------------------------------------------------->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="metadata" poster="/assets/images/hero-poster.jpg" id="heroVideo">
+          <source src="/assets/videos/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-canvas" id="heroCanvas" aria-hidden="true"></div>
+      <div class="hero-spotlight" id="heroSpotlight" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge">
+            <span class="dot" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            </span>
+            Evidence-based career intelligence
+          </span>
+
+          <h1>Your Skills. <em>Your Proof.</em><br>Your Next Opportunity.</h1>
+
+          <p class="hero-lead">
+            Build a professional portfolio, prove your skills with real evidence, discover matching jobs
+            and scholarships, and take the next step toward your career with SkillProof.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="/auth.html?mode=register">
+              Build My Portfolio
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#matching">Explore Opportunities</a>
+          </div>
+
+          <div class="hero-proof">
+            <div><strong>Evidence mapped</strong><span>Every skill linked</span></div>
+            <div><strong>Explainable scores</strong><span>No black boxes</span></div>
+            <div><strong>Verified listings</strong><span>Admin review workflow</span></div>
+          </div>
+        </div>
+
+        <!-- Product preview -->
+        <div class="hero-preview" id="heroPreview">
+          <div class="preview-window spotlight-card">
+            <div class="preview-bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span>Portfolio preview</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-head">
+                <div class="preview-avatar" aria-hidden="true">AK</div>
+                <div>
+                  <h4>Frontend Developer Portfolio</h4>
+                  <p>Computer Science · Portfolio-ready</p>
+                </div>
+              </div>
+
+              <div class="preview-score">
+                <div>
+                  <div class="label">Portfolio score</div>
+                  <div class="value">82<small> / 100</small></div>
+                </div>
+                <svg class="spark" viewBox="0 0 84 32" fill="none" aria-hidden="true">
+                  <path d="M1 27 12 22 22 24 33 15 44 18 55 10 66 12 83 3" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1 27 12 22 22 24 33 15 44 18 55 10 66 12 83 3V32H1z" fill="url(#sparkFill)"/>
+                  <defs><linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="32"><stop stop-color="#14B8A6" stop-opacity=".28"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></linearGradient></defs>
+                </svg>
+              </div>
+
+              <div class="preview-skills">
+                <div class="preview-skill">
+                  <span class="name">JavaScript</span><span class="lvl">Strong evidence</span>
+                  <span class="bar"><i style="width:86%"></i></span>
+                </div>
+                <div class="preview-skill">
+                  <span class="name">CSS &amp; responsive design</span><span class="lvl">Good evidence</span>
+                  <span class="bar"><i style="width:74%"></i></span>
+                </div>
+                <div class="preview-skill">
+                  <span class="name">React</span><span class="lvl">Learning · add evidence</span>
+                  <span class="bar"><i style="width:38%"></i></span>
+                </div>
+              </div>
+
+              <div class="preview-foot">
+                <span class="preview-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>3 projects linked</span>
+                <span class="preview-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>2 certificates</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-float" aria-hidden="true">
+            <div class="top"><strong>Frontend role</strong><span class="match">82%</span></div>
+            <div class="line"><i></i></div>
+            <p>7 of 9 requirements evidenced · 2 skills to strengthen</p>
+          </div>
+          <div class="preview-caption">Product interface preview</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability strip ------------------------------------------------------>
+    <div class="capability-strip">
+      <div class="container capability-inner">
+        <span>Built for students and job seekers</span>
+        <div class="capability-list">
+          <span class="capability-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 3 8l9 5 9-5z"/><path d="M3 12l9 5 9-5"/></svg>Portfolio builder</span>
+          <span class="capability-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Evidence library</span>
+          <span class="capability-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Explainable matching</span>
+          <span class="capability-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Admin verification</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Introduction ---------------------------------------------------------->
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="split-media">
+          <img src="/assets/images/team-collaboration.jpg" alt="A diverse team collaborating around a table in a modern workspace" width="1600" height="1067" loading="lazy" decoding="async">
+          <div class="media-overlay">
+            <span class="badge badge--teal">Portfolio</span>
+            <span class="badge badge--accent">Evidence</span>
+            <span class="badge badge--violet">Opportunities</span>
+          </div>
+        </div>
+        <div class="split-copy">
+          <span class="eyebrow">Why SkillProof</span>
+          <h2>A portfolio that proves what you can do — not just what you claim.</h2>
+          <p>
+            Most portfolios are lists of skills. SkillProof connects each skill to the project, certificate,
+            work sample or experience that supports it, then uses that evidence to guide your next move.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>One professional profile.</strong> Education, skills, projects, certificates, experience and achievements in one structured record.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Transparent analysis.</strong> Completeness, evidence coverage and goal compatibility scored with documented rules.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Actionable next steps.</strong> Skill gaps become a roadmap, not a dead-end report.</span></li>
+          </ul>
+          <a class="btn btn--ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works ---------------------------------------------------------->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">The workflow</span>
+          <h2 class="section-title">From scattered achievements to evidence-backed readiness</h2>
+          <p class="section-lead">Four connected stages, each powered by your real profile data.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card spotlight-card">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+            <h3>Build your profile</h3>
+            <p>A guided ten-step wizard captures your education, skills, projects and goals — and saves as you go.</p>
+          </article>
+          <article class="step-card spotlight-card">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div>
+            <h3>Attach evidence</h3>
+            <p>Link projects, certificates, work samples and documents to the skills they genuinely support.</p>
+          </article>
+          <article class="step-card spotlight-card">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18"/><path d="M6 16v-5M11 16V7M16 16v-3M21 16V5"/></svg></div>
+            <h3>Analyse readiness</h3>
+            <p>See completeness, evidence coverage and how closely your profile matches your target role.</p>
+          </article>
+          <article class="step-card spotlight-card">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div>
+            <h3>Apply with confidence</h3>
+            <p>Filter opportunities by real eligibility, save them, and track every application in one place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio builder ----------------------------------------------------->
+    <section class="section" id="portfolio">
+      <div class="container split split--reverse">
+        <div class="split-media">
+          <img src="/assets/images/portfolio-documents.jpg" alt="A printed professional portfolio and dashboard charts on a desk" width="1600" height="1067" loading="lazy" decoding="async">
+          <div class="media-overlay">
+            <span class="badge">6 templates</span>
+            <span class="badge">PDF export</span>
+            <span class="badge">Public URL</span>
+          </div>
+        </div>
+        <div class="split-copy">
+          <span class="eyebrow">Portfolio builder</span>
+          <h2>A portfolio that stays organised as your career grows.</h2>
+          <p>
+            Every section is structured data, not free-form text — so it can be analysed, reordered,
+            exported and published without rewriting anything.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Six professional templates</strong> from modern to technical and academic, with accent customisation.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Section control</strong> — reorder, hide and preview each section before publishing.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Real PDF export</strong> generated on the server, ready to attach to an application.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Shareable public page</strong> at /portfolio/your-name, with contact details opt-in only.</span></li>
+          </ul>
+          <a class="btn btn--primary" href="/auth.html?mode=register">Start building</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evidence -------------------------------------------------------------->
+    <section class="section section--alt" id="evidence">
+      <div class="container split">
+        <div class="split-media">
+          <img src="/assets/images/skill-learning.jpg" alt="A student studying a programming textbook beside a laptop" width="1600" height="1067" loading="lazy" decoding="async">
+          <div class="media-overlay">
+            <span class="badge badge--success">Strong evidence</span>
+            <span class="badge badge--warning">Limited evidence</span>
+            <span class="badge badge--danger">Claimed only</span>
+          </div>
+        </div>
+        <div class="split-copy">
+          <span class="eyebrow">Skills &amp; evidence</span>
+          <h2>Know the difference between a claim and proof.</h2>
+          <p>
+            SkillProof does not treat a self-declared skill as verified. It shows exactly how much support each
+            skill has, and which evidence would strengthen it.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Evidence levels</strong> — no evidence, limited, good or strong, based on types and volume of support.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Explicit mapping</strong> — attach one piece of evidence to several skills, or let SkillProof suggest links from your projects.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Honest labels</strong> — user-provided links are marked as such; nothing is presented as independently verified.</span></li>
+          </ul>
+          <a class="btn btn--ghost" href="#matching">See how it feeds matching</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job matching ---------------------------------------------------------->
+    <section class="section" id="matching">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Smart job matching</span>
+          <h2 class="section-title">Recommendations built from requirements, not guesswork</h2>
+          <p class="section-lead">
+            Every score is a weighted comparison of your evidenced skills, education, experience,
+            career goal and work preferences — with mandatory requirements checked separately.
+          </p>
+        </div>
+
+        <div class="match-demo">
+          <div class="match-card spotlight-card">
+            <div class="job-top">
+              <div>
+                <h3>Junior Frontend Developer</h3>
+                <p class="small muted" style="margin:0">Sample role · hybrid · entry level</p>
+              </div>
+              <div class="match-score-ring" aria-label="82 percent match"><span>82%</span></div>
+            </div>
+            <div class="match-meta">
+              <div><span>Required skills</span>7 of 9 evidenced</div>
+              <div><span>Education</span>Bachelor's — met</div>
+              <div><span>Experience</span>4 months recorded</div>
+              <div><span>Eligibility</span>Partially meets requirements</div>
+            </div>
+            <div class="chips">
+              <span class="chip chip--match">HTML</span>
+              <span class="chip chip--match">CSS</span>
+              <span class="chip chip--match">JavaScript</span>
+              <span class="chip chip--match">Git</span>
+              <span class="chip chip--missing">React</span>
+              <span class="chip chip--missing">REST APIs</span>
+            </div>
+            <p class="match-explain">
+              “Your profile matches 7 of 9 required skills. Build a React project that consumes a public API,
+              publish it on GitHub, and attach it as evidence to close both gaps.”
+            </p>
+          </div>
+
+          <div class="match-side">
+            <div class="card">
+              <h3 class="card-title">Eligibility, not just a number</h3>
+              <p class="card-sub mb-2">High scores never hide an unmet mandatory requirement.</p>
+              <div class="eligibility-row"><span class="k">Mandatory skills</span><span class="v"><svg class="icon-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 13 4 4L19 7"/></svg>All present</span></div>
+              <div class="eligibility-row"><span class="k">Education requirement</span><span class="v"><svg class="icon-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 13 4 4L19 7"/></svg>Met</span></div>
+              <div class="eligibility-row"><span class="k">Preferred skills</span><span class="v"><svg class="icon-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>2 missing</span></div>
+              <div class="eligibility-row"><span class="k">Application readiness</span><span class="v"><svg class="icon-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>Almost ready</span></div>
+            </div>
+            <div class="card">
+              <h3 class="card-title">Every recommendation explains itself</h3>
+              <p class="card-sub">Matched skills, missing skills, education and experience checks, goal relevance and the next practical step — generated from the job's actual requirements.</p>
+            </div>
+          </div>
+        </div>
+        <p class="tiny muted center mt-2">Illustrative interface example. Live matches are calculated from your own profile and administrator-managed listings.</p>
+      </div>
+    </section>
+
+    <!-- Scholarships ---------------------------------------------------------->
+    <section class="section section--alt" id="scholarships">
+      <div class="container split split--reverse">
+        <div class="split-media">
+          <img src="/assets/images/graduation.jpg" alt="Graduates throwing caps into a clear blue sky" width="1600" height="1067" loading="lazy" decoding="async">
+          <div class="media-overlay">
+            <span class="badge badge--success">Eligible</span>
+            <span class="badge badge--warning">More information required</span>
+            <span class="badge badge--danger">Not eligible</span>
+          </div>
+        </div>
+        <div class="split-copy">
+          <span class="eyebrow">Scholarship discovery</span>
+          <h2>Eligibility screening before you spend hours applying.</h2>
+          <p>
+            Scholarships are checked against your nationality, degree level, field of study, GPA, age,
+            financial-need criteria and deadline. Missing information is requested — never guessed.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Hard criteria are separated</strong> from soft signals, so you know what genuinely blocks an application.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Document checklists</strong> show what to prepare and whether it already exists in your evidence library.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Screening, clearly labelled</strong> — never presented as a provider's award decision.</span></li>
+          </ul>
+          <a class="btn btn--ghost" href="/auth.html?mode=register">Check my eligibility</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skill gap + roadmap --------------------------------------------------->
+    <section class="section" id="analysis">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Skill gap analysis</span>
+          <h2 class="section-title">A roadmap, not just a score</h2>
+          <p class="section-lead">Gaps are compared against the requirements of your chosen role, then turned into tasks you can complete and track.</p>
+        </div>
+
+        <div class="split">
+          <div class="split-copy">
+            <ul class="feature-list">
+              <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Missing vs. weak</strong> — separate skills you have not started from skills with insufficient evidence or level.</span></li>
+              <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Prioritised recommendations</strong> with why it matters, current status, a learning action and a practical project.</span></li>
+              <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>Trackable roadmap</strong> — learn, build, publish evidence, then re-run the analysis to see progress.</span></li>
+            </ul>
+            <a class="btn btn--primary" href="/auth.html?mode=register">Build my roadmap</a>
+          </div>
+
+          <div class="card">
+            <div class="row row--between mb-2">
+              <div>
+                <h3 class="card-title" style="margin:0">Frontend Developer readiness</h3>
+                <p class="card-sub" style="margin:0">Illustrative roadmap example</p>
+              </div>
+              <span class="badge badge--accent">40% ready</span>
+            </div>
+            <div class="progress mb-3"><span style="width:40%"></span></div>
+            <div class="stack-sm">
+              <div class="row row--between" style="font-size:13px">
+                <span><span class="badge badge--success badge--sm">Done</span> HTML &amp; CSS fundamentals</span>
+                <span class="muted tiny">Evidence: 3 items</span>
+              </div>
+              <div class="row row--between" style="font-size:13px">
+                <span><span class="badge badge--warning badge--sm">In progress</span> JavaScript to advanced level</span>
+                <span class="muted tiny">Project + certificate</span>
+              </div>
+              <div class="row row--between" style="font-size:13px">
+                <span><span class="badge badge--sm">Next</span> Learn React fundamentals</span>
+                <span class="muted tiny">2–3 weeks</span>
+              </div>
+              <div class="row row--between" style="font-size:13px">
+                <span><span class="badge badge--sm">Next</span> Build an API-consuming project</span>
+                <span class="muted tiny">2–4 weeks</span>
+              </div>
+              <div class="row row--between" style="font-size:13px">
+                <span><span class="badge badge--sm">Next</span> Publish evidence to portfolio</span>
+                <span class="muted tiny">3–5 days</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public portfolio + PDF ------------------------------------------------>
+    <section class="section section--alt" id="sharing">
+      <div class="container split">
+        <div class="split-media">
+          <img src="/assets/images/student-laptop.jpg" alt="A student working on a laptop outdoors" width="1600" height="1067" loading="lazy" decoding="async">
+        </div>
+        <div class="split-copy">
+          <span class="eyebrow">Share your work</span>
+          <h2>One profile. A public link. A professional PDF.</h2>
+          <p>
+            Publish a responsive portfolio at a clean URL, control whether your email and phone appear,
+            and export a PDF generated from the same structured data.
+          </p>
+          <div class="feature-grid" style="grid-template-columns:1fr 1fr;gap:12px">
+            <div class="feature-card" style="padding:18px">
+              <h3 style="font-size:0.92rem">Public URL</h3>
+              <p style="font-size:12px">skillproof.app/portfolio/your-name — unpublish at any time.</p>
+            </div>
+            <div class="feature-card" style="padding:18px">
+              <h3 style="font-size:0.92rem">Privacy controls</h3>
+              <p style="font-size:12px">Contact details are opt-in; documents stay private.</p>
+            </div>
+            <div class="feature-card" style="padding:18px">
+              <h3 style="font-size:0.92rem">PDF export</h3>
+              <p style="font-size:12px">Server-generated, A4, ready to attach.</p>
+            </div>
+            <div class="feature-card" style="padding:18px">
+              <h3 style="font-size:0.92rem">Social metadata</h3>
+              <p style="font-size:12px">Clean previews when your link is shared.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -------------------------------------------------------------->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Platform benefits</span>
+          <h2 class="section-title">Designed for the way careers actually start</h2>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><h3>Save hours of research</h3><p>Only see opportunities your profile can realistically support, with the gaps explained.</p></div>
+          </div>
+          <div class="benefit">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <div><h3>Trustworthy listings</h3><p>Administrator-managed records carry a verification status, source link and last-checked date.</p></div>
+          </div>
+          <div class="benefit">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div>
+            <div><h3>Progress you can measure</h3><p>Re-run analysis after each roadmap task and watch evidence coverage and readiness change.</p></div>
+          </div>
+          <div class="benefit">
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 15h4"/></svg></div>
+            <div><h3>Everything in one place</h3><p>Saved opportunities, applications, deadlines, evidence and portfolio sections stay in sync.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ------------------------------------------------------------------>
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Questions worth asking</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is every skill I add considered “verified”?</summary>
+            <div class="faq-body">No. A skill you declare is a claim until evidence supports it. SkillProof labels the strength of that support as none, limited, good or strong, and never presents a user-provided link as independently verified.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Where do the job and scholarship listings come from?</summary>
+            <div class="faq-body">The initial release uses administrator-managed listings with a source name, official URL, deadline and verification date. Demo records are clearly labelled and are never mixed with verified opportunities.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How is the match percentage calculated?</summary>
+            <div class="faq-body">Each job is scored on required skills (40%), preferred skills (15%), education (15%), experience (10%), career-goal relevance (10%) and location/work preferences (10%). Education and mandatory skills are also checked separately, so a high score cannot hide an unmet requirement.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does SkillProof decide whether I get a scholarship?</summary>
+            <div class="faq-body">No. It performs an eligibility screening against published criteria in your profile and tells you what is met, missing or unknown. Providers make the actual decision — always confirm details on their official page.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Who can see my documents and personal details?</summary>
+            <div class="faq-body">Uploaded files are stored outside the public web directory and served only to you. On a public portfolio, email and phone are hidden unless you explicitly enable them; transcripts and application notes are never published.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I download my portfolio?</summary>
+            <div class="faq-body">Yes. PDF export is generated on the server from your portfolio sections and evidence summary, and downloads directly to your device.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA ------------------------------------------------------------->
+    <section class="section">
+      <div class="container">
+        <div class="final-cta">
+          <span class="eyebrow" style="justify-content:center">Start now</span>
+          <h2>Make your skills impossible to ignore.</h2>
+          <p>Create your profile, attach real evidence, and see which opportunities you are genuinely ready for.</p>
+          <div class="actions">
+            <a class="btn btn--primary btn--lg" href="/auth.html?mode=register">Create free account</a>
+            <a class="btn btn--ghost btn--lg" href="/auth.html">Sign in</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand mb-2" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span>SkillProof</span>
+          </a>
+          <p class="small muted" style="max-width:290px">An evidence-based portfolio, job and scholarship recommendation system. Final-year project, University of Mianwali.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#how">How it works</a>
+          <a href="#portfolio">Portfolio builder</a>
+          <a href="#matching">Job matching</a>
+          <a href="#scholarships">Scholarships</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="/auth.html">Sign in</a>
+          <a href="/auth.html?mode=register">Create account</a>
+          <a href="/auth.html?mode=forgot">Reset password</a>
+          <a href="/dashboard">Dashboard</a>
+        </div>
+        <div class="footer-col">
+          <h4>Project</h4>
+          <a href="#about">About SkillProof</a>
+          <a href="#faq">FAQ</a>
+          <a href="#benefits">Benefits</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> SkillProof · University of Mianwali</span>
+        <span>Media: Pexels · Built with Node.js, Express, MySQL and Three.js</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="/vendor/gsap/gsap.min.js"></script>
+  <script src="/vendor/gsap/ScrollTrigger.min.js"></script>
+  <script type="module" src="/assets/js/home.js"></script>
+</body>
+</html>

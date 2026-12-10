@@ -1,0 +1,35 @@
+{
+  "name": "skillproof",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillProof - An Evidence-Based Portfolio, Job and Scholarship Recommendation System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "db:migrate": "node database/migrate.js",
+    "db:seed": "node database/seed.js",
+    "db:reset": "node database/migrate.js --reset && node database/seed.js",
+    "admin:create": "node database/create-admin.js",
+    "test": "node --test backend/tests/algorithms.test.js backend/tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "chart.js": "4.4.4",
+    "cookie-parser": "1.4.6",
+    "dotenv": "16.4.5",
+    "express": "4.19.2",
+    "express-mysql-session": "3.0.3",
+    "express-rate-limit": "7.4.0",
+    "express-session": "1.18.0",
+    "gsap": "3.12.5",
+    "helmet": "7.1.0",
+    "multer": "1.4.5-lts.1",
+    "mysql2": "3.11.3",
+    "pdfkit": "0.15.0",
+    "three": "0.169.0"
+  }
+}

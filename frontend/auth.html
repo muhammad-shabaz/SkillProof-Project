@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · SkillProof</title>
+  <meta name="description" content="Sign in to SkillProof or create your account to build an evidence-based portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body class="auth-page">
+  <aside class="auth-aside">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+      </span>
+      <span>SkillProof<small>Evidence-based careers</small></span>
+    </a>
+
+    <div>
+      <span class="eyebrow">Career intelligence</span>
+      <h2>Proof beats promises. Build a portfolio that shows the work.</h2>
+      <p>Every skill you claim gets linked to projects, certificates and experience — then matched against real opportunity requirements.</p>
+      <ul class="auth-points">
+        <li>
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span>
+          <span><strong>Evidence-first profile</strong>Education, skills, projects and certificates in one structured record.</span>
+        </li>
+        <li>
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span>
+          <span><strong>Explainable matching</strong>See exactly why a job or scholarship fits — and what is missing.</span>
+        </li>
+        <li>
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span>
+          <span><strong>A portfolio you can share</strong>Public URL, privacy controls and server-generated PDF export.</span>
+        </li>
+      </ul>
+    </div>
+
+    <p class="auth-aside-footer">SkillProof · University of Mianwali · Final-year project</p>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        </span>
+        <span>SkillProof</span>
+      </a>
+
+      <div id="authBanner" class="hidden"></div>
+
+      <div class="auth-tabs" id="authTabs" role="tablist">
+        <button class="auth-tab is-active" data-mode="login" role="tab" aria-selected="true">Sign in</button>
+        <button class="auth-tab" data-mode="register" role="tab" aria-selected="false">Create account</button>
+      </div>
+
+      <h1 class="auth-heading" id="authHeading">Welcome back</h1>
+      <p class="auth-sub" id="authSub">Sign in to continue building your evidence-backed portfolio.</p>
+
+      <!-- Login -->
+      <form class="auth-form" id="loginForm" autocomplete="on">
+        <div class="field">
+          <label for="loginEmail">Email address</label>
+          <input class="input" type="email" id="loginEmail" name="email" placeholder="you@example.com" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="input-group">
+            <input class="input" type="password" id="loginPassword" name="password" placeholder="Your password" required autocomplete="current-password">
+            <button class="input-icon" type="button" data-toggle-password="loginPassword" aria-label="Show password">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="row row--between mb-2">
+          <label class="checkbox"><input type="checkbox" name="remember" id="rememberMe"> <span>Remember me</span></label>
+          <button class="btn btn--quiet btn--xs" type="button" data-mode="forgot">Forgot password?</button>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit" id="loginSubmit">Sign in</button>
+      </form>
+
+      <!-- Register -->
+      <form class="auth-form hidden" id="registerForm" autocomplete="on">
+        <div class="user-type-grid">
+          <label class="user-type-option">
+            <input type="radio" name="user_type" value="student" checked>
+            <span>Student<small>Studying or graduating</small></span>
+          </label>
+          <label class="user-type-option">
+            <input type="radio" name="user_type" value="job_seeker">
+            <span>Job seeker<small>Looking for work</small></span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label for="regName">Full name</label>
+          <input class="input" type="text" id="regName" name="full_name" placeholder="Ayesha Khan" required minlength="2" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="regEmail">Email address</label>
+          <input class="input" type="email" id="regEmail" name="email" placeholder="you@example.com" required autocomplete="email">
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regPassword">Password</label>
+            <div class="input-group">
+              <input class="input" type="password" id="regPassword" name="password" placeholder="At least 8 characters" required minlength="8" autocomplete="new-password">
+              <button class="input-icon" type="button" data-toggle-password="regPassword" aria-label="Show password">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="regConfirm">Confirm password</label>
+            <input class="input" type="password" id="regConfirm" name="confirm_password" placeholder="Repeat password" required minlength="8" autocomplete="new-password">
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regCountry">Country</label>
+            <input class="input" type="text" id="regCountry" name="country" placeholder="Pakistan">
+          </div>
+          <div class="field">
+            <label for="regEducation">Education level</label>
+            <select class="select" id="regEducation" name="education_level">
+              <option value="">Select level</option>
+              <option value="high_school">High school</option>
+              <option value="diploma">Diploma</option>
+              <option value="undergraduate" selected>Undergraduate</option>
+              <option value="masters">Master's</option>
+              <option value="phd">PhD</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="regInterest">Career interest</label>
+          <input class="input" type="text" id="regInterest" name="career_interest" placeholder="e.g. Frontend development">
+        </div>
+        <label class="checkbox mb-2"><input type="checkbox" id="regTerms" required> <span>I understand SkillProof is a portfolio and recommendation tool, and that opportunity details must be confirmed with providers.</span></label>
+        <button class="btn btn--primary btn--block" type="submit" id="registerSubmit">Create my account</button>
+      </form>
+
+      <!-- Forgot -->
+      <form class="auth-form hidden" id="forgotForm">
+        <div class="auth-note auth-note--info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>Enter the email on your account. A reset link is generated with a 30-minute expiry.</span>
+        </div>
+        <div class="field">
+          <label for="forgotEmail">Email address</label>
+          <input class="input" type="email" id="forgotEmail" name="email" placeholder="you@example.com" required autocomplete="email">
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">Send reset instructions</button>
+        <div id="forgotResult" class="mt-2"></div>
+      </form>
+
+      <!-- Reset -->
+      <form class="auth-form hidden" id="resetForm">
+        <div class="form-grid">
+          <div class="field span-2">
+            <label for="resetPassword">New password</label>
+            <input class="input" type="password" id="resetPassword" name="password" placeholder="At least 8 characters" required minlength="8" autocomplete="new-password">
+          </div>
+          <div class="field span-2">
+            <label for="resetConfirm">Confirm new password</label>
+            <input class="input" type="password" id="resetConfirm" name="confirm_password" placeholder="Repeat password" required minlength="8">
+          </div>
+        </div>
+        <input type="hidden" id="resetToken" name="token">
+        <button class="btn btn--primary btn--block" type="submit">Update password</button>
+      </form>
+
+      <p class="auth-alt" id="authAlt">New to SkillProof? <a href="#" data-mode="register">Create a free account</a></p>
+
+      <div class="auth-demo hidden" id="demoBox">
+        <span>Demo account · <code>student@skillproof.demo</code> / <code>Demo@12345</code></span>
+        <button class="btn btn--ghost btn--xs" type="button" id="fillDemo">Fill</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script type="module" src="/assets/js/auth.js"></script>
+</body>
+</html>

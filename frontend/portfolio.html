@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio · SkillProof</title>
+  <meta name="description" id="portfolioDescription" content="An evidence-backed portfolio built with SkillProof.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" id="ogTitle" content="Portfolio · SkillProof">
+  <meta property="og:description" id="ogDescription" content="An evidence-backed portfolio built with SkillProof.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/portfolio.css">
+  <noscript><style>.pf-loading { display: none !important; }</style></noscript>
+</head>
+<body class="pf-body pf-template-modern">
+  <div class="pf-preview-bar" id="previewBar" hidden>
+    <span><strong>Preview</strong> — this is how your portfolio will look when published.</span>
+    <span class="pf-preview-actions">
+      <a class="pf-btn pf-btn--ghost" href="/dashboard#/portfolio">Back to editor</a>
+      <button class="pf-btn pf-btn--solid" id="downloadPdf" type="button">Download PDF</button>
+    </span>
+  </div>
+
+  <header class="pf-nav" id="pfNav">
+    <a class="pf-brand" href="/" aria-label="SkillProof home">
+      <span class="pf-brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+      </span>
+      <span id="brandName">Portfolio</span>
+    </a>
+    <nav class="pf-nav-links" id="navLinks" aria-label="Portfolio sections"></nav>
+    <a class="pf-nav-cta" id="navContact" href="#contact" hidden>Get in touch</a>
+  </header>
+
+  <main id="portfolioRoot" aria-live="polite">
+    <div class="pf-loading">
+      <div class="pf-skeleton pf-skeleton--title"></div>
+      <div class="pf-skeleton pf-skeleton--text"></div>
+      <div class="pf-skeleton pf-skeleton--block"></div>
+    </div>
+  </main>
+
+  <footer class="pf-footer">
+    <p>Built with <a href="/">SkillProof</a> — evidence-based career portfolios.</p>
+  </footer>
+
+  <script type="module" src="/assets/js/portfolio-public.js"></script>
+</body>
+</html>
