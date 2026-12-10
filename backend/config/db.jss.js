@@ -15,7 +15,11 @@ const pool = mysql.createPool({
   charset: 'utf8mb4',
   decimalNumbers: true,
   dateStrings: true,
-  timezone: 'Z'
+timezone: 'Z',
+ssl: {
+  ca: process.env.DB_SSL_CA,
+  minVersion: 'TLSv1.2'
+}
 });
 
 /** Run a parameterised query and return rows. */
